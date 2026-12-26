@@ -1,0 +1,4 @@
+[build]
+  base = "next-js-portfolio-1"
+  command = "npm run build"
+  publish = ".next"

@@ -102,7 +102,11 @@ ${colorConfig
 }
 
 const ChartTooltip = RechartsPrimitive.Tooltip
-type ChartTooltipItem = NonNullable<DefaultTooltipContentProps<number, string>["payload"]>[number]
+type ChartTooltipValue = number | string | Array<number | string>
+type ChartTooltipName = number | string
+type ChartTooltipItem = NonNullable<
+  DefaultTooltipContentProps<ChartTooltipValue, ChartTooltipName>["payload"]
+>[number]
 
 const ChartTooltipContent = React.forwardRef<
   HTMLDivElement,
